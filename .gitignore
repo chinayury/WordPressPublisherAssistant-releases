@@ -1,0 +1,11 @@
+*.zip
+*.zip.sha256
+*.tar.gz
+*.exe
+*.db
+.env
+logs/
+__pycache__/
+Thumbs.db
+desktop.ini
+.DS_Store
